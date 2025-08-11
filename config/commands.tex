@@ -1,0 +1,32 @@
+% Commandes pour ABI
+\newcommand{\abi}{\textbf{ABI}}
+\newcommand{\abifull}{\textbf{Applied Biotech \& Innovation}}
+
+% Commandes pour le formatage selon consignes
+\newcommand{\tech}[1]{\texttt{#1}}
+\newcommand{\trl}[1]{\textbf{TRL #1}}
+
+% Environnement pour les encadrés de définition
+\newenvironment{defbox}[1]
+{\begin{center}\fbox{\begin{minipage}{0.9\textwidth}\textbf{#1}\\}
+{\end{minipage}}\end{center}}
+
+% Commande pour les figures avec numérotation cohérente
+\newcommand{\insertfigure}[4]{
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=#2]{#1}
+        \caption{#3}
+        \label{#4}
+    \end{figure}
+}
+
+% Commande pour les tableaux
+\newcommand{\inserttable}[4]{
+    \begin{table}[H]
+        \centering
+        \caption{#3}
+        \label{#4}
+        #1
+    \end{table}
+}

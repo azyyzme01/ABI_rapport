@@ -1,0 +1,72 @@
+% TITRES CONFORMES AUX CONSIGNES
+
+% Titre principal du document (24pt, centré)
+\usepackage{titling}
+\pretitle{\begin{center}\fontsize{24}{28.8}\selectfont\bfseries}
+\posttitle{\end{center}}
+
+% Formatage des chapitres et sections
+\usepackage{titlesec}
+
+% Chapitres (taille décroissante, gras, numérotés)
+\titleformat{\chapter}[display]
+{\normalfont\Large\bfseries}
+{\chaptertitlename\ \thechapter}{20pt}{\Large}
+
+% Sections (gras, numérotées 1, 1.1, etc.)
+\titleformat{\section}
+{\normalfont\large\bfseries}
+{\thesection}{0.20cm}{}
+
+\titleformat{\subsection}
+{\normalfont\normalsize\bfseries}
+{\thesubsection}{0.20cm}{}
+
+% Espacement des titres (retrait 0.20cm)
+\titlespacing{\section}{0.20cm}{0.30cm}{0.20cm}
+\titlespacing{\subsection}{0.40cm}{0.30cm}{0.20cm}
+
+% MISE EN VALEUR DU CONTENU
+% Exemples en italique
+\newcommand{\exemple}[1]{\textit{#1}}
+
+% Définitions encadrées
+\usepackage{tcolorbox}
+\newtcolorbox{definition}{
+    colback=gray!10,
+    colframe=black,
+    boxrule=1pt,
+    arc=0pt
+}
+
+% Éléments essentiels en gras
+\newcommand{\essentiel}[1]{\textbf{#1}}
+
+% PARAGRAPHES (alinéa première ligne 0.50cm)
+\usepackage{indentfirst}
+\setlength{\parindent}{0.50cm}
+
+% JUSTIFICATION droite et gauche (par défaut avec geometry)
+
+% FIGURES avec numérotation cohérente
+\captionsetup[figure]{name=Fig.}
+\captionsetup[table]{name=Tab.}
+
+% Style des listings (pour annexes)
+\lstdefinestyle{codestyle}{
+    basicstyle=\ttfamily\footnotesize,
+    numbers=left,
+    numberstyle=\tiny,
+    frame=single,
+    breaklines=true,
+    showstringspaces=false
+}
+
+% Pour le glossaire
+\usepackage{enumitem} % Pour personnaliser les listes
+\usepackage{tcolorbox} % Pour les boîtes colorées (déjà dans vos packages)
+
+% Style personnalisé pour le glossaire
+\renewcommand{\glsnamefont}[1]{\textbf{\color{blue!70}#1}}
+\renewcommand{\glossarypreamble}{\vspace{-0.5cm}}
+\setlength{\glsdescwidth}{0.7\textwidth}

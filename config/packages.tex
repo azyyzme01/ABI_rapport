@@ -1,0 +1,164 @@
+% ============================================================================
+% PACKAGES.TEX - Configuration optimisée pour rapport PFE
+% ============================================================================
+
+% ENCODAGE ET LANGUE (doit être en premier)
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{fontawesome}
+\usepackage{fontawesome5}
+
+
+% MISE EN PAGE CONFORME AUX CONSIGNES
+\usepackage[left=2.5cm,right=2.5cm,top=2.5cm,bottom=2.5cm]{geometry}
+\usepackage{setspace}
+\setstretch{1.15}  % Interligne 1.15
+
+% POLICE OBLIGATOIRE : Times New Roman 12pt (CORRIGÉ)
+\usepackage{newtxtext,newtxmath}  % Meilleure implémentation Times New Roman
+\usepackage{microtype}  % Améliore la typographie
+
+% COULEURS (palette ABI adaptée)
+\usepackage{xcolor}
+\definecolor{ABIBlue}{RGB}{29,113,184}
+\definecolor{ABIGreen}{RGB}{0,161,154}
+\definecolor{ABIGray}{RGB}{135,135,135}
+\definecolor{ABIOrange}{RGB}{255,165,0}
+
+% BOÎTES COLORÉES ET ICÔNES
+\usepackage{tcolorbox}
+\tcbuselibrary{breakable,skins}
+\usepackage{fontawesome5}  % Version mise à jour
+
+% Configuration des boîtes colorées (AJOUTÉ)
+\newtcolorbox{infobox}{
+    colback=blue!5!white,
+    colframe=blue!75!black,
+    leftrule=3mm,
+    title={\faInfoCircle\ Information Clé},
+    breakable,
+    enhanced
+}
+
+\newtcolorbox{keypoint}{
+    colback=green!5!white,
+    colframe=green!75!black,
+    leftrule=3mm,
+    title={\faCheckCircle\ Point Essentiel},
+    breakable,
+    enhanced
+}
+
+\newtcolorbox{techbox}{
+    colback=orange!5!white,
+    colframe=orange!75!black,
+    leftrule=3mm,
+    title={\faCogs\ Détail Technique},
+    breakable,
+    enhanced
+}
+
+% TABLEAUX PROFESSIONNELS
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{ltxtable}  % Pour tableaux longs avec tabularx
+\usepackage{pgf-pie}
+
+\usepackage[acronym,toc,nonumberlist,style=altlist]{glossaries}
+\usepackage{glossary-mcols} % Pour affichage multi-colonnes (optionnel)
+\makeglossaries
+
+
+% GESTION DES DÉBORDEMENTS (SOLUTION OVERFULL HBOX)
+\usepackage{ragged2e}
+\setlength{\emergencystretch}{3em}  % Permet plus de flexibilité
+\tolerance=1000
+\hbadness=10000
+
+% GRAPHIQUES ET IMAGES
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{wrapfig}
+
+% TIKZ POUR DIAGRAMMES (optimisé)
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric,calc}
+
+% MATHÉMATIQUES ET FORMULES
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsfonts}
+
+% LIENS ET RÉFÉRENCES
+\usepackage[hidelinks,colorlinks=false]{hyperref}
+\usepackage{cleveref}
+\usepackage{url}
+\usepackage{breakurl}  % Pour les URLs longues
+
+% BIBLIOGRAPHIE
+\usepackage[backend=biber,style=ieee,sorting=none]{biblatex}
+\addbibresource{bibliography.bib}
+
+% CODE ET LISTINGS (pour annexes)
+\usepackage{listings}
+\usepackage{minted}
+
+% Configuration listings (AMÉLIORÉE)
+\lstset{
+    basicstyle=\small\ttfamily,
+    keywordstyle=\color{blue}\bfseries,
+    commentstyle=\color{green!60!black},
+    stringstyle=\color{red},
+    breaklines=true,
+    breakatwhitespace=true,
+    numbers=left,
+    numberstyle=\tiny\color{gray},
+    stepnumber=1,
+    numbersep=8pt,
+    frame=single,
+    backgroundcolor=\color{gray!10},
+    captionpos=b,
+    showstringspaces=false
+}
+
+% EN-TÊTES ET PIEDS DE PAGE
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[R]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+
+
+% PARAMÈTRES TYPOGRAPHIQUES
+\setlength{\parindent}{0.5cm}
+\setlength{\parskip}{0.3em}
+
+% SOLUTIONS POUR MOTS LONGS (ÉVITER OVERFULL HBOX)
+\usepackage{hyphenat}
+\hyphenation{bio-tech-no-lo-gie bio-tech-no-lo-gies tech-no-lo-gie}
+\hyphenation{clas-si-fi-ca-tion pré-dic-tion trans-for-ma-tion}
+
+% ÉNUMÉRATIONS PERSONNALISÉES
+\usepackage{enumitem}
+\setlist[itemize]{leftmargin=1.5em, itemsep=0.2em}
+\setlist[enumerate]{leftmargin=1.5em, itemsep=0.2em}
+
+
+
+
+
+
+
+% FIXES POUR COMPATIBILITÉ
+\makeatletter
+\renewcommand{\fnum@figure}{Figure \thefigure}
+\renewcommand{\fnum@table}{Tableau \thetable}
+\makeatother
+

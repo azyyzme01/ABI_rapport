@@ -1,0 +1,57 @@
+\documentclass[12pt,a4paper,oneside]{report}
+
+% Configurations
+\input{config/packages}
+\input{config/commands}
+\input{config/styles}
+
+\begin{document}
+
+
+
+% Page de garde
+\input{frontmatter/titlepage}
+
+% Formulaire de validation
+\input{frontmatter/validation_form}
+
+% Pages préliminaires
+\pagenumbering{roman}
+\input{frontmatter/dedication}
+\input{frontmatter/acknowledgments}
+\input{frontmatter/abstract}
+
+% Tables des matières
+\tableofcontents
+\listoffigures
+\listoftables
+\input{frontmatter/acronyms}
+
+\input{frontmatter/glossary}
+\clearpage
+
+% CORPS DU RAPPORT (NUMÉROTATION ARABE)
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% Introduction
+\input{chapters/introduction}
+
+% Chapitres principaux
+\input{chapters/chapter1}
+\input{chapters/chapter2}
+\input{chapters/chapter3}
+\input{chapters/chapter4}
+
+% Conclusion
+\input{chapters/conclusion}
+
+% Bibliographie
+\printbibliography
+
+% Annexes
+\appendix
+% \input{appendices/annexe1}
+% \input{appendices/annexe2}
+
+\end{document}

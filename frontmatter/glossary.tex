@@ -1,0 +1,171 @@
+% frontmatter/glossary.tex
+
+\chapter*{Glossaire}
+\addcontentsline{toc}{chapter}{Glossaire}
+\markboth{GLOSSAIRE}{GLOSSAIRE}
+
+\begin{infobox}
+Ce glossaire définit les termes techniques, acronymes et technologies utilisés dans ce rapport. Les définitions sont adaptées au contexte de la plateforme ABI et du domaine biotechnologique.
+\end{infobox}
+
+%====================================================================================
+% SECTION 1: TECHNOLOGIES WEB ET FRAMEWORKS
+%====================================================================================
+
+\section*{\faCode\hspace{0.3em} Technologies Web et Frameworks}
+
+\begin{description}[leftmargin=0pt, labelwidth=3.5cm, labelsep=0.5cm, font=\bfseries\color{blue!70}]
+
+\item[Flask] 
+\textit{Framework web Python} - Micro-framework léger et modulaire pour développer des applications web et APIs REST. Utilisé dans le projet pour créer le backend et les endpoints API de la plateforme ABI.
+
+\item[React.js] 
+\textit{Bibliothèque JavaScript} - Framework JavaScript développé par Facebook pour construire des interfaces utilisateur interactives. Employé pour développer le frontend moderne et responsive de la plateforme.
+
+\item[Power BI] 
+\textit{Outil de Business Intelligence} - Solution Microsoft d'analyse et de visualisation de données. Intégré pour créer les tableaux de bord analytiques et les rapports visuels de la plateforme.
+
+\end{description}
+
+%====================================================================================
+% SECTION 2: BASES DE DONNÉES ET RECHERCHE
+%====================================================================================
+
+\section*{\faDatabase\hspace{0.3em} Bases de Données et Moteurs de Recherche}
+
+\begin{description}[leftmargin=0pt, labelwidth=3.5cm, labelsep=0.5cm, font=\bfseries\color{green!70}]
+
+\item[PostgreSQL] 
+\textit{Système de gestion de base de données relationnelle} - SGBD open source robuste et extensible. Utilisé comme data warehouse principal pour stocker les données structurées selon le modèle en étoile.
+
+\item[OpenSearch] 
+\textit{Moteur de recherche et d'analyse} - Fork open source d'Elasticsearch optimisé pour la recherche vectorielle et textuelle. Implémenté pour la recherche hybride (sémantique + lexicale) dans le module RAG.
+
+\end{description}
+
+%====================================================================================
+% SECTION 3: MACHINE LEARNING ET IA
+%====================================================================================
+
+\section*{\faRobot\hspace{0.3em} Machine Learning et Intelligence Artificielle}
+
+\begin{description}[leftmargin=0pt, labelwidth=3.5cm, labelsep=0.5cm, font=\bfseries\color{orange!70}]
+
+\item[Scikit-learn] 
+\textit{Bibliothèque ML Python} - Framework de machine learning offrant des algorithmes de classification, régression et clustering. Base pour l'implémentation des modèles de classification dans le projet.
+
+\item[XGBoost] 
+\textit{Extreme Gradient Boosting} - Implémentation optimisée de l'algorithme de gradient boosting. Modèle principal pour la classification TRL avec une précision de 82\%.
+
+\item[LightGBM] 
+\textit{Light Gradient Boosting Machine} - Framework de gradient boosting développé par Microsoft, optimisé pour la vitesse. Utilisé dans l'ensemble learning pour validation croisée (80\% précision).
+
+\item[Random Forest] 
+\textit{Forêt aléatoire} - Algorithme d'ensemble utilisant plusieurs arbres de décision. Employé comme modèle de baseline robuste (78\% précision) dans le système de classification.
+
+\item[PyTorch] 
+\textit{Framework Deep Learning} - Bibliothèque Python pour l'apprentissage profond développée par Meta. Utilisée pour l'optimisation GPU des modèles BERT et le traitement des embeddings.
+
+\item[Ollama] 
+\textit{Plateforme LLM locale} - Outil permettant d'exécuter des modèles de langage localement. Déployé pour héberger BioMistral-7B sur l'infrastructure locale avec GPU RTX 3050 Ti.
+
+\end{description}
+
+%====================================================================================
+% SECTION 4: TRAITEMENT DU LANGAGE NATUREL
+%====================================================================================
+
+\section*{\faLanguage\hspace{0.3em} Traitement du Langage Naturel (NLP)}
+
+\begin{description}[leftmargin=0pt, labelwidth=3.5cm, labelsep=0.5cm, font=\bfseries\color{purple!70}]
+
+\item[SpaCy] 
+\textit{Bibliothèque NLP industrielle} - Framework Python pour le traitement avancé du langage naturel. Utilisé pour le preprocessing des textes et l'extraction d'entités nommées.
+
+\item[Hugging Face] 
+\textit{Plateforme de modèles NLP} - Écosystème offrant des modèles pré-entraînés et des outils pour le NLP. Source des modèles BERT spécialisés utilisés dans le projet.
+
+\item[BioBERT] 
+\textit{Biomedical BERT} - Modèle BERT pré-entraîné sur corpus biomédical (PubMed + PMC). Employé pour l'extraction d'entités biomédicales avec un F1-score de 0.87.
+
+\item[PubMedBERT] 
+\textit{BERT spécialisé PubMed} - Modèle entraîné exclusivement sur abstracts PubMed. Modèle principal pour les embeddings textuels et classification TRL (87\% précision).
+
+\item[BioMistral-7B] 
+\textit{LLM biomédical} - Modèle de langage de 7 milliards de paramètres spécialisé en biomédecine. Utilisé pour la génération de réponses dans le chatbot RAG.
+
+\item[SentenceTransformers] 
+\textit{Framework d'embeddings} - Bibliothèque Python pour générer des représentations vectorielles de phrases. Utilisée pour créer les embeddings sémantiques dans le système de recherche.
+
+\end{description}
+
+%====================================================================================
+% SECTION 5: CONCEPTS ET ACRONYMES TECHNIQUES
+%====================================================================================
+
+\section*{\faGraduationCap\hspace{0.3em} Concepts et Acronymes Techniques}
+
+\begin{description}[leftmargin=0pt, labelwidth=3.5cm, labelsep=0.5cm, font=\bfseries\color{red!70}]
+
+\item[RAG] 
+\textit{Retrieval-Augmented Generation} - Architecture combinant recherche d'information et génération de texte. Implémentée pour créer un chatbot capable de répondre en s'appuyant sur une base documentaire.
+
+\item[TRL] 
+\textit{Technology Readiness Level} - Échelle de 1 à 9 mesurant la maturité technologique. Métrique centrale du projet pour évaluer l'avancement des innovations biotechnologiques.
+
+\item[NER] 
+\textit{Named Entity Recognition} - Reconnaissance d'entités nommées. Technique NLP pour identifier automatiquement molécules, gènes, maladies dans les textes biomédicaux.
+
+\item[Relation Extraction] 
+\textit{Extraction de relations} - Technique NLP identifiant les liens entre entités. Utilisée pour cartographier les interactions drug-disease dans les publications.
+
+\item[Text Summarization] 
+\textit{Résumé automatique} - Génération automatique de résumés concis à partir de textes longs. Appliquée pour synthétiser les abstracts PubMed volumineux.
+
+\item[Predictive Analytics] 
+\textit{Analyse prédictive} - Utilisation de données historiques et ML pour prédire des tendances futures. Employée pour anticiper l'évolution TRL des technologies sur 5 ans.
+
+\item[Anomaly Detection] 
+\textit{Détection d'anomalies} - Identification de patterns inhabituels dans les données. Utilisée pour repérer les technologies disruptives via algorithmes non-supervisés.
+
+\end{description}
+
+%====================================================================================
+% SECTION 6: ACRONYMES MÉTIER
+%====================================================================================
+
+\section*{\faBriefcase\hspace{0.3em} Acronymes Métier et Domaine}
+
+\begin{description}[leftmargin=0pt, labelwidth=3.5cm, labelsep=0.5cm, font=\bfseries\color{teal!70}]
+
+\item[ETL] 
+\textit{Extract, Transform, Load} - Processus d'extraction, transformation et chargement de données. Pipeline central traitant 34,138 enregistrements en 70 minutes.
+
+\item[API] 
+\textit{Application Programming Interface} - Interface de programmation permettant la communication entre applications. Backend Flask expose 15 endpoints REST pour le frontend.
+
+\item[SGBD] 
+\textit{Système de Gestion de Base de Données} - Logiciel gérant le stockage et l'accès aux données. PostgreSQL sert de SGBD principal du projet.
+
+\item[GPU] 
+\textit{Graphics Processing Unit} - Processeur graphique utilisé pour l'accélération des calculs. RTX 3050 Ti optimise les performances ML avec un gain de 21.8x.
+
+\item[CRUD] 
+\textit{Create, Read, Update, Delete} - Opérations de base sur les données. Pattern implémenté dans l'API Flask pour la gestion des ressources.
+
+\item[JWT] 
+\textit{JSON Web Token} - Standard pour l'authentification sécurisée. Utilisé pour sécuriser l'accès aux endpoints de l'API.
+
+\item[REST] 
+\textit{Representational State Transfer} - Architecture pour services web. Style architectural adopté pour l'API backend de la plateforme.
+
+\end{description}
+
+%====================================================================================
+% NOTE FINALE
+%====================================================================================
+
+\vspace{1cm}
+\begin{techbox}
+\textbf{Note :} Ce glossaire couvre les principaux termes techniques utilisés dans ce rapport. Pour des définitions plus détaillées ou des concepts non listés, référez-vous aux chapitres correspondants où ces technologies sont expliquées dans leur contexte d'utilisation.
+\end{techbox}

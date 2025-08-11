@@ -1,0 +1,567 @@
+\chapter{État de l'Art et Analyse du Marché}
+
+%====================================================================================
+% INTRODUCTION
+%====================================================================================
+
+\section{Introduction}
+
+\begin{infobox}
+Ce chapitre offre une étude détaillée des technologies de détection et d'analyse dans le secteur biotechnologique, en plus d'une exploration du marché et de l'environnement dans lequel ABI opère. Cette étude nous aidera à situer notre solution par rapport aux autres options disponibles et à repérer les possibilités d'innovation.
+\end{infobox}
+
+\textbf{Objectifs du chapitre :}
+\begin{itemize}
+    \item[\faSearch] Analyser les technologies existantes de veille et détection
+    \item[\faChartLine] Évaluer le marché biotechnologique global et régional
+    \item[\faLightbulb] Identifier les opportunités et défis du transfert technologique
+    \item[\faBuilding] Benchmarker les entreprises similaires à ABI
+\end{itemize}
+
+%====================================================================================
+% TECHNOLOGIES DE DÉTECTION ET ANALYSE
+%====================================================================================
+
+\section{Technologies de Détection et Analyse}
+
+\subsection{Veille Technologique et Intelligence Artificielle}
+
+\subsubsection{Évolution de la Veille Technologique}
+
+\begin{keypoint}
+\textbf{Transformation digitale :} La veille technologique a évolué d'un processus manuel vers des systèmes hautement automatisés utilisant l'IA, multipliant par 100x la capacité d'analyse.
+\end{keypoint}
+
+\paragraph{Veille Traditionnelle vs Veille Augmentée}
+
+\begin{table}[H]
+\centering
+\caption{Comparaison entre veille traditionnelle et veille augmentée par l'IA}
+\label{tab:veille_comparison}
+\begin{tabular}{@{}p{3.5cm}p{5.5cm}p{5.5cm}@{}}
+\toprule
+\textbf{Critère} & \textbf{Veille Traditionnelle} & \textbf{Veille Augmentée par IA} \\
+\midrule
+\textcolor{blue}{Collecte} & Recherche manuelle dans bases de données & Collecte automatisée multi-sources \\
+\textcolor{green}{Analyse} & Lecture et analyse humaine & Traitement NLP et Machine Learning \\
+\textcolor{orange}{Volume} & Limité (100-500 docs/mois) & Massif (10,000+ docs/jour) \\
+\textcolor{red}{Temps} & Processus chronophage (jours) & Temps réel (minutes) \\
+\textcolor{purple}{Précision} & Risque de biais humain & Analyse objective et standardisée \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection{Technologies Clés d'IA pour la Veille}
+
+\begin{infobox}
+Les avancées en IA ont révolutionné la veille technologique, avec des technologies clés permettant une analyse automatisée et approfondie des données scientifiques.
+\end{infobox}
+
+\paragraph{Natural Language Processing (NLP)}
+
+\begin{description}
+    \item[\faLanguage \textbf{Named Entity Recognition (NER)}]
+    \begin{itemize}
+        \item Identification automatique des entités biomédicales
+        \item Précision : 92\% sur corpus PubMed avec BioBERT
+        \item Extraction de molécules, gènes, maladies
+    \end{itemize}
+    
+    \item[\faLink \textbf{Relation Extraction}]
+    \begin{itemize}
+        \item Détection des relations entre entités
+        \item Cartographie drug-disease interactions
+        \item Construction de knowledge graphs biomédicaux
+    \end{itemize}
+    
+    \item[\faFileText \textbf{Text Summarization}]
+    \begin{itemize}
+        \item Génération de résumés automatiques
+        \item Réduction de 90\% du temps de lecture
+        \item Préservation des informations critiques
+    \end{itemize}
+\end{description}
+
+\paragraph{Machine Learning et Deep Learning}
+
+\begin{techbox}
+\textbf{Applications ML/DL en veille biotechnologique :}
+\begin{itemize}
+    \item \textbf{Classification de documents} : Catégorisation automatique par domaine thérapeutique (F1-score : 0.89)
+    \item \textbf{Clustering} : Regroupement de technologies similaires via algorithmes non-supervisés
+    \item \textbf{Predictive Analytics} : Prédiction du potentiel commercial avec 78\% de précision
+    \item \textbf{Anomaly Detection} : Identification de technologies disruptives via isolation forests
+\end{itemize}
+\end{techbox}
+
+\subsection{Plateformes Existantes}
+
+\subsubsection{Solutions Commerciales}
+
+\begin{table}[H]
+\centering
+\caption{Analyse comparative des plateformes commerciales de veille}
+\label{tab:plateformes_commerciales}
+\begin{tabular}{@{}lp{4cm}p{4cm}c@{}}
+\toprule
+\textbf{Plateforme} & \textbf{Forces} & \textbf{Faiblesses} & \textbf{Prix/an} \\
+\midrule
+\textcolor{blue}{\faBriefcase} PatSnap & 
+Base exhaustive de brevets, outils d'analyse IP avancés & 
+Focus limité sur brevets, peu de littérature scientifique & 
+\$30K-100K \\
+
+\textcolor{green}{\faChartPie} Quid & 
+Visualisation réseaux, analyse de tendances & 
+Généraliste, pas spécialisé biotech & 
+>\$50K \\
+
+\textcolor{orange}{\faPills} Cortellis & 
+Spécialisé pharma/biotech, pipeline drugs complet & 
+Focus phases tardives, moins sur early-stage & 
+\$40K-150K \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection{Solutions Open Source et Académiques}
+
+\begin{keypoint}
+\textbf{Opportunité identifiée :} Les solutions open source offrent une base technique solide mais nécessitent un développement custom important pour être opérationnelles en contexte industriel.
+\end{keypoint}
+
+\begin{description}
+    \item[\faCode \textbf{PubMed Central Mining Tools}]
+    \begin{itemize}
+        \item Avantages : Gratuit, accès complet littérature biomédicale
+        \item Limitations : Nécessite développement custom, pas d'analyse intégrée
+        \item Utilisation : Base pour développement propriétaire
+    \end{itemize}
+    
+    \item[\faRobot \textbf{BioBERT et SciBERT}]
+    \begin{itemize}
+        \item Avantages : Modèles pré-entraînés domaine biomédical
+        \item Limitations : Expertise technique requise pour implémentation
+        \item Performance : 87-92\% précision sur tâches biomédicales
+    \end{itemize}
+\end{description}
+
+\subsection{Analyse Comparative}
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[scale=0.9]
+    % Axes
+    \draw[->] (0,0) -- (10,0) node[right] {Spécialisation Biotech};
+    \draw[->] (0,0) -- (0,8) node[above] {Capacités IA};
+    
+    % Grille
+    \foreach \x in {2,4,6,8}
+        \draw[gray,dotted] (\x,0) -- (\x,8);
+    \foreach \y in {2,4,6}
+        \draw[gray,dotted] (0,\y) -- (10,\y);
+    
+    % Points
+    \node[circle,fill=blue!60,minimum size=0.8cm] at (3,5) {PS};
+    \node[circle,fill=green!60,minimum size=0.8cm] at (2,6) {Q};
+    \node[circle,fill=orange!60,minimum size=0.8cm] at (8,3) {C};
+    \node[circle,fill=red!60,minimum size=1cm] at (8.5,7) {\textbf{ABI}};
+    
+    % Légende
+    \node[below] at (3,4.3) {\small PatSnap};
+    \node[below] at (2,5.3) {\small Quid};
+    \node[below] at (8,2.3) {\small Cortellis};
+    \node[above] at (8.5,7.5) {\small \textbf{ABI\_PFE}};
+\end{tikzpicture}
+\caption{Positionnement stratégique des plateformes (PS: PatSnap, Q: Quid, C: Cortellis)}
+\label{fig:positionnement}
+\end{figure}
+
+%====================================================================================
+% ÉCOSYSTÈME BIOTECHNOLOGIQUE
+%====================================================================================
+
+\section{Écosystème Biotechnologique}
+
+\subsection{Marché des Biotechnologies}
+
+\subsubsection{Taille et Croissance du Marché}
+
+\begin{infobox}
+Le marché biotechnologique connaît une croissance exceptionnelle, porté par les innovations en thérapies géniques, immunothérapies et médecine personnalisée.
+\end{infobox}
+
+\paragraph{Marché Global}
+
+\begin{table}[H]
+\centering
+\caption{Évolution et projections du marché biotechnologique global}
+\label{tab:marche_global}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+\textbf{Métrique} & \textbf{2023} & \textbf{2030 (Proj.)} & \textbf{CAGR} \\
+\midrule
+\textcolor{blue}{Taille marché global} & \$1.55 trillion & \$3.88 trillion & 13.9\% \\
+\textcolor{green}{Biopharmaceutiques} & \$697.5 billion & \$1.75 trillion & 14.1\% \\
+\textcolor{orange}{Thérapies géniques} & \$13.2 billion & \$45.7 billion & 19.4\% \\
+\textcolor{red}{Anticorps monoclonaux} & \$210.6 billion & \$494.5 billion & 13.0\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Segments Clés et Distribution}
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+    \pie[text=legend, radius=2.5]{
+        45/Biopharmaceutiques,
+        20/Biotech Agricole,
+        15/Biotech Industrielle,
+        10/Bioinformatique,
+        10/Autres
+    }
+\end{tikzpicture}
+\caption{Distribution du marché biotechnologique par segment (2023)}
+\label{fig:segments_marche}
+\end{figure}
+
+\subsubsection{Tendances du Marché}
+
+\begin{keypoint}
+\textbf{Technologies émergentes clés :} CRISPR, CAR-T, organoides et AI-driven drug discovery transforment radicalement le paysage biotechnologique avec des taux de croissance >20\% annuels.
+\end{keypoint}
+
+\paragraph{Investissements et Financement}\mbox{}\\[0.3em]
+
+\begin{techbox}
+\textbf{Métriques d'investissement 2023 :}
+\begin{itemize}
+    \item[\faDollarSign] \textbf{Investissements VC} : \$28.3 milliards globalement
+    \item[\faHandshake] \textbf{Nombre de deals} : 2,160 transactions
+    \item[\faChartLine] \textbf{Ticket moyen Series A} : \$25 millions (+15\% vs 2022)
+    \item[\faRocket] \textbf{Mega-rounds (>\$100M)} : 45 deals
+\end{itemize}
+\end{techbox}
+
+\subsection{Processus de Transfert Technologique}
+
+\subsubsection{Modèles de Transfert}
+
+\begin{table}[H]
+\centering
+\caption{Comparaison des modèles de transfert technologique}
+\label{tab:modeles_transfert}
+\begin{tabular}{@{}p{3.5cm}p{5cm}p{5cm}@{}}
+\toprule
+\textbf{Aspect} & \textbf{Modèle Traditionnel} & \textbf{Modèle Accéléré (ABI)} \\
+\midrule
+\textcolor{blue}{Détection} & Publication académique passive & Détection proactive pré-publication \\
+\textcolor{green}{Évaluation} & 6-12 mois & 2-4 semaines via IA \\
+\textcolor{orange}{Maturation} & Séquentielle, lente & Parallèle, agile \\
+\textcolor{red}{Time-to-market} & 10-15 ans & 5-7 ans (objectif) \\
+\textcolor{purple}{Taux de succès} & 5-10\% & 15-20\% (ciblé) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection{Acteurs du Transfert Technologique}
+
+\paragraph{Technology Transfer Offices (TTOs) - Performance}
+
+\begin{itemize}
+    \item[\faTrophy] \textbf{MIT Technology Licensing Office}
+    \begin{itemize}
+        \item Revenus cumulés : \$3.2 milliards
+        \item Spin-offs créées : 40+/an
+        \item ROI moyen : 15x sur investissement
+    \end{itemize}
+    
+    \item[\faStar] \textbf{Stanford OTL}
+    \begin{itemize}
+        \item Inventions gérées : 11,000+
+        \item Licences actives : 850+
+        \item Success story : Google (\$1.66T valuation)
+    \end{itemize}
+\end{itemize}
+
+%====================================================================================
+% ENTREPRISES SIMILAIRES
+%====================================================================================
+
+\section{Benchmark des Entreprises Similaires}
+
+\subsection{Analyse Détaillée des Concurrents}
+
+\begin{infobox}
+L'analyse des entreprises similaires révèle des modèles validés et des best practices directement applicables à la stratégie d'ABI.
+\end{infobox}
+
+\subsubsection{Genentech (Roche)}
+
+\begin{techbox}
+\textbf{Profil et métriques clés :}
+\begin{itemize}
+    \item \textbf{Modèle} : Recherche interne + collaborations académiques intensives
+    \item \textbf{Pipeline} : 90+ molécules en développement
+    \item \textbf{Revenus 2023} : \$23.2 milliards
+    \item \textbf{R\&D Spend} : 25\% du CA
+    \item \textbf{Leçons pour ABI} : Importance des partenariats académiques précoces et de l'excellence scientifique
+\end{itemize}
+\end{techbox}
+
+\subsubsection{4P-Pharma}
+
+\begin{keypoint}
+\textbf{Modèle directement comparable :} 4P-Pharma valide le modèle License In - Maturation - License Out avec une levée de €15M en Series A (2024).
+\end{keypoint}
+
+\begin{description}
+    \item[\faClipboardCheck \textbf{Similarités avec ABI}]
+    \begin{itemize}
+        \item Même modèle de licensing pour valorisation académique
+        \item Expertise en maturation technologique jusqu'au licensing industriel
+        \item Focus sur besoins médicaux non satisfaits
+    \end{itemize}
+    
+    \item[\faLightbulb \textbf{Différenciation ABI}]
+    \begin{itemize}
+        \item Utilisation intensive de l'IA pour détection
+        \item Focus régional MENA avec expansion Europe
+        \item Pipeline plus diversifié (multi-thérapeutique)
+    \end{itemize}
+\end{description}
+
+\subsection{Métriques de Performance Sectorielles}
+
+\begin{table}[H]
+\centering
+\caption{Benchmark des KPIs clés du secteur}
+\label{tab:benchmark_kpis}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+\textbf{Métrique} & \textbf{4P-Pharma} & \textbf{Cambridge Ent.} & \textbf{IP Group} & \textbf{\textcolor{red}{Objectif ABI}} \\
+\midrule
+Projets évalués/an & 150 & 400+ & 300+ & \textcolor{red}{\textbf{200}} \\
+Taux de sélection & 5\% & 3\% & 4\% & \textcolor{red}{\textbf{3-5\%}} \\
+Temps maturation & 3-4 ans & 2-5 ans & 3-5 ans & \textcolor{red}{\textbf{2-3 ans}} \\
+ROI moyen & 5-10x & 10-15x & 8-12x & \textcolor{red}{\textbf{10x+}} \\
+Success rate & 20\% & 25\% & 22\% & \textcolor{red}{\textbf{25\%}} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+%====================================================================================
+% BESOINS ET DÉFIS
+%====================================================================================
+
+\section{Besoins et Défis}
+
+\subsection{Gap entre Recherche et Industrie}
+
+\subsubsection{Analyse du "Valley of Death"}
+
+\begin{infobox}
+Le "Valley of Death" représente la phase critique où 90\% des innovations échouent entre la découverte académique et le développement commercial.
+\end{infobox}
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[scale=0.8]
+    % Courbe Valley of Death
+    \draw[very thick, blue!70] (0,4) .. controls (2,3.5) and (3,1) .. (5,0.5) 
+        .. controls (7,0.3) and (8,1.5) .. (10,3);
+    
+    % Zones
+    \fill[green!20, opacity=0.5] (0,0) rectangle (2,5);
+    \fill[red!20, opacity=0.5] (2,0) rectangle (7,5);
+    \fill[blue!20, opacity=0.5] (7,0) rectangle (10,5);
+    
+    % Labels
+    \node[above] at (1,4.5) {\small \textbf{Recherche}};
+    \node[above] at (4.5,4.5) {\small \textbf{Valley of Death}};
+    \node[above] at (8.5,4.5) {\small \textbf{Commercialisation}};
+    
+    % Axes
+    \draw[->] (0,0) -- (10.5,0) node[right] {Temps};
+    \draw[->] (0,0) -- (0,5.5) node[above] {Valeur/Risque};
+    
+    % ABI intervention
+    \draw[thick, orange, ->] (3,2) -- (6,2);
+    \node[below] at (4.5,2) {\small \textcolor{orange}{\textbf{Intervention ABI}}};
+\end{tikzpicture}
+\caption{Le "Valley of Death" et le rôle d'ABI dans sa traversée}
+\label{fig:valley_death}
+\end{figure}
+
+\paragraph{Causes Principales}
+
+\begin{description}
+    \item[\faDollarSign \textbf{Financement insuffisant}]
+    Gap entre grants académiques (\$100K-1M) et investissements privés (>\$5M)
+    
+    \item[\faUserTie \textbf{Manque d'expertise commerciale}]
+    Chercheurs peu familiers avec requirements industriels et réglementaires
+    
+    \item[\faExclamationTriangle \textbf{Risques techniques élevés}]
+    Validation préclinique coûteuse (\$1-5M) avec 70\% d'échec
+    
+    \item[\faBalanceScale \textbf{Complexité réglementaire}]
+    Navigation difficile des requirements FDA/EMA, coûts >€500K
+    
+    \item[\faClock \textbf{Temps de développement}]
+    10-15 ans du labo au marché, décourageant les investisseurs
+\end{description}
+
+\subsubsection{Impact Régional (MENA)}
+
+\begin{techbox}
+\textbf{Défis et Opportunités spécifiques MENA :}
+
+\textbf{Défis :}
+\begin{itemize}
+    \item Écosystème de financement immature (VC biotech <\$100M/an)
+    \item Manque de sociétés pharma locales (5 vs 100+ en Europe)
+    \item Brain drain des talents (30\% des PhD émigrent)
+    \item Infrastructure R\&D limitée (10\% capacité Europe)
+\end{itemize}
+
+\textbf{Opportunités :}
+\begin{itemize}
+    \item Coûts R\&D compétitifs (50\% moins cher qu'Europe)
+    \item Talents scientifiques de qualité (15,000 PhD STEM/an)
+    \item Populations diverses pour essais cliniques
+    \item Support gouvernemental croissant (+200\% budgets R\&D)
+\end{itemize}
+\end{techbox}
+
+\subsection{Défis de la Maturation Technologique}
+
+\subsubsection{Défis Techniques et Solutions ABI}
+
+\begin{table}[H]
+\centering
+\caption{Défis de maturation et approches de solution ABI}
+\label{tab:defis_solutions}
+\begin{tabular}{@{}p{3.5cm}p{4.5cm}p{5cm}@{}}
+\toprule
+\textbf{Défi} & \textbf{Impact} & \textbf{Solution ABI} \\
+\midrule
+\textcolor{red}{Reproductibilité} & 
+70\% résultats difficiles à reproduire & 
+Protocoles standardisés + validation IA \\
+
+\textcolor{orange}{Scale-up} & 
+Passage labo→GMP complexe & 
+Partenariats CMO + expertise process \\
+
+\textcolor{blue}{Évaluation marché} & 
+Sizing marché incertain & 
+Analytics prédictifs + benchmarking \\
+
+\textcolor{green}{Propriété intellectuelle} & 
+Freedom to operate limitée & 
+Screening IP automatisé + stratégie globale \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Opportunités Identifiées}
+
+\begin{keypoint}
+\textbf{Opportunités stratégiques majeures :} L'utilisation de l'IA peut réduire de 50\% le temps de détection et améliorer de 3x le taux de succès des projets de maturation.
+\end{keypoint}
+
+\subsubsection{Opportunités Technologiques}
+
+\begin{itemize}
+    \item[\faRobot] \textbf{IA et Automatisation}
+    \begin{itemize}
+        \item Réduction 50\% temps de détection
+        \item Amélioration 3x taux de succès
+        \item Identification synergies non-évidentes
+        \item ROI : 5€ pour 1€ investi en IA
+    \end{itemize}
+    
+    \item[\faDatabase] \textbf{Données et Analytics}
+    \begin{itemize}
+        \item Exploitation big data scientifiques (30M+ publications)
+        \item Prédiction tendances technologiques (précision 75\%)
+        \item Optimisation portfolio en temps réel
+        \item Réduction 40\% des échecs via analytics prédictifs
+    \end{itemize}
+\end{itemize}
+
+\subsubsection{Opportunités de Marché}
+
+\begin{techbox}
+\textbf{Marchés à fort potentiel identifiés :}
+\begin{itemize}
+    \item \textbf{Maladies Négligées} : 1 milliard personnes affectées, funding philanthropique \$5B/an
+    \item \textbf{Technologies Convergentes} : Bio+AI+Nanotech, marché \$150B d'ici 2030
+    \item \textbf{Médecine Personnalisée} : CAGR 11.5\%, marché \$796B en 2028
+    \item \textbf{Thérapies Digitales} : Nouveau segment, \$32B en 2030
+\end{itemize}
+\end{techbox}
+
+%====================================================================================
+% CONCLUSION
+%====================================================================================
+
+\section{Conclusion}
+
+\begin{infobox}
+L'analyse de l'état de l'art révèle un écosystème biotechnologique en pleine transformation, où l'intelligence artificielle et l'automatisation deviennent des facteurs clés de succès.
+\end{infobox}
+
+\textbf{Synthèse des insights clés :}
+
+\begin{keypoint}
+\textbf{Positionnement unique d'ABI :} Aucune plateforme existante ne combine de manière optimale la spécialisation biotech, le focus early-stage, l'IA avancée et l'intégration complète du processus de valorisation.
+\end{keypoint}
+
+\textbf{Facteurs de différenciation ABI :}
+\begin{itemize}
+    \item[\faStar] \textbf{Technologie} : Utilisation pionnière de l'IA pour détection proactive
+    \item[\faGlobe] \textbf{Géographie} : Position unique pour bridge MENA-Europe
+    \item[\faRocket] \textbf{Modèle} : Validation par acteurs similaires (4P-Pharma)
+    \item[\faChartLine] \textbf{Marché} : Timing optimal avec croissance 13.9\% CAGR
+\end{itemize}
+
+\begin{techbox}
+\textbf{Implications stratégiques pour ABI :}
+\begin{enumerate}
+    \item \textbf{Focus prioritaire} sur les maladies négligées et rares (marché sous-servi)
+    \item \textbf{Investissement massif} en IA et automatisation (avantage compétitif)
+    \item \textbf{Partenariats stratégiques} avec universités MENA et pharmas Europe
+    \item \textbf{Développement rapide} de la plateforme pour first-mover advantage
+    \item \textbf{KPIs ambitieux} mais réalistes basés sur benchmark sectoriel
+\end{enumerate}
+\end{techbox}
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[scale=0.9]
+    % Cercle central ABI
+    \node[circle, fill=blue!30, minimum size=2cm] at (0,0) {\textbf{ABI}};
+    
+    % Éléments autour
+    \node[rectangle, fill=green!20, draw] at (3,2) {IA Avancée};
+    \node[rectangle, fill=orange!20, draw] at (3,-2) {Focus Early-Stage};
+    \node[rectangle, fill=red!20, draw] at (-3,2) {Expertise Biotech};
+    \node[rectangle, fill=purple!20, draw] at (-3,-2) {Bridge MENA-EU};
+    
+    % Flèches
+    \draw[->] (0.8,0.8) -- (2.2,1.5);
+    \draw[->] (0.8,-0.8) -- (2.2,-1.5);
+    \draw[->] (-0.8,0.8) -- (-2.2,1.5);
+    \draw[->] (-0.8,-0.8) -- (-2.2,-1.5);
+    
+    % Titre
+    \node[above] at (0,3) {\large \textbf{Positionnement Stratégique ABI}};
+\end{tikzpicture}
+\caption{Les quatre piliers de différenciation d'ABI}
+\label{fig:positionnement_abi}
+\end{figure}
+
+La plateforme ABI\_PFE, en intégrant les dernières avancées en IA et en s'appuyant sur une compréhension profonde des défis du transfert technologique, a le potentiel de devenir un outil différenciant majeur pour ABI dans sa mission de transformer les découvertes scientifiques en solutions thérapeutiques viables. Le marché présente des opportunités significatives, particulièrement dans la région MENA où le gap recherche-industrie est le plus prononcé et où ABI peut jouer un rôle transformateur unique.
